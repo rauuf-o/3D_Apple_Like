@@ -1,15 +1,16 @@
 import React from "react";
 import Hero from "./components/Hero";
 import Image from "next/image";
+import ProductViewer from "./components/ProductViewer";
+import { gsap } from "gsap";
+import { ScrollTrigger, SplitText } from "gsap/all";
+gsap.registerPlugin(ScrollTrigger);
 const page = () => {
   return (
-    <section id="hero">
-      <div>
-        <h1>MacBook Pro</h1>
-        <Image src="/title.png" alt="MacBook Title" width={1000} height={400} />
-      </div>
-      <video src="/videos/hero.mp4 " autoPlay muted playsInline></video>
-    </section>
+    <main>
+      <Hero></Hero>
+      <ProductViewer></ProductViewer>
+    </main>
   );
 };
 
